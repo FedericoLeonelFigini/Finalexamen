@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nombre": "Manicura" },
+  { "id": 2, "nombre": "Pedicura" },
+  { "id": 3, "nombre": "Maquillaje" },
+  { "id": 4, "nombre": "Spa facial" },
+  { "id": 5, "nombre": "Depilación" }
+]
