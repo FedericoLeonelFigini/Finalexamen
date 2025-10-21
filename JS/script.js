@@ -19,7 +19,7 @@ const reservas = JSON.parse(localStorage.getItem("reservas")) || [];
 // ---------------------------
 async function cargarServicios() {
   try {
-    const resp = await fetch("data/servicios.json");
+    const resp = await fetch("./data/servicios.json");
     if (!resp.ok) throw new Error("HTTP " + resp.status);
     servicios = await resp.json();
   } catch (err) {
