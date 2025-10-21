@@ -1,3 +1,5 @@
+//EXAMEN FINAL JAVASCRIPT Federico L. Figini
+
 // ---------------------------
 // Datos simulados
 // ---------------------------
